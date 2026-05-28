@@ -1,0 +1,60 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Large binary / installer files
+*.dmg
+*.zip
+*.crdownload
+*.pkg
+*.exe
+*.iso
+
+# Large data files (keep these local only)
+sales.csv
+job_salary_prediction_dataset.csv
+Global_YouTube_Statistics*.csv
+*Depression Dataset.csv
+demo_mlexpec.tsv
+output_python.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Jupyter runtime
+.jupyter/
+
+# Data files (large files - comment out if you want to track these)
+# *.csv
+# *.xlsx
+# *.xls
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+
+# Conda
+.conda/
